@@ -3,5 +3,6 @@
 int main()
 {
     printf("Hello Git!\n");
-    return 0;
-}
+	printf("Learning Git/n");    
+	return 0;
+	}
